@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <title>Fred & Maura — 28 Agosto 2027</title>
+  <meta name="description" content="Convite de casamento de Fred & Maura — 28 de Agosto de 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <img class="hero-photo" src="assets/foto1.jpeg" alt="Fred e Maura">
+    <div class="hero-overlay"></div>
+    <div class="topbar">
+      <button class="menu-btn" aria-label="Abrir menu" onclick="toggleMenu()">☰ <span>MENU</span></button>
+      <button class="music-btn" onclick="toggleMusic()">▷ <span id="musicText">Tocar música</span></button>
+    </div>
+    <nav class="menu" id="menu">
+      <a href="#inicio" onclick="toggleMenu()">Início</a>
+      <a href="#dia" onclick="toggleMenu()">O grande dia</a>
+      <a href="#programa" onclick="toggleMenu()">Programa</a>
+      <a href="#rsvp" onclick="toggleMenu()">RSVP</a>
+      <a href="#galeria" onclick="toggleMenu()">Galeria</a>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">Com a bênção de Deus e de nossas famílias</p>
+      <p class="intro">convidamo-lo para celebrar<br>o nosso grande dia</p>
+      <h1>FRED <span>&amp;</span> MAURA</h1>
+      <div class="ornament">──── <b>♡</b> ────</div>
+      <p class="date">28 · AGOSTO · 2027</p>
+      <p class="venue">MOZAL · VILLA VERDE</p>
+      <a class="btn nude" href="#dia">ABRIR CONVITE</a>
+    </div>
+    <div class="scroll">⌄</div>
+  </header>
+
+  <section class="countdown">
+    <p class="section-kicker">FALTA POUCO</p>
+    <div class="count-grid">
+      <div><strong id="days">—</strong><span>DIAS</span></div>
+      <div><strong id="hours">—</strong><span>HORAS</span></div>
+      <div><strong id="minutes">—</strong><span>MINUTOS</span></div>
+      <div><strong id="seconds">—</strong><span>SEGUNDOS</span></div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="dia">
+      <p class="section-kicker">TUDO SOBRE O NOSSO DIA</p>
+      <h2>O grande dia</h2>
+      <div class="divider"></div>
+
+      <div class="event-grid">
+        <article class="event">
+          <div class="icon">⌂</div>
+          <h3>CERIMÓNIA RELIGIOSA</h3>
+          <time>10:00</time>
+          <p>Igreja Assembleia de Deus Africana<br>“ADA”<br><small>atrás da Assembleia da República</small></p>
+          <a class="outline-btn" href="https://maps.app.goo.gl/ryoopndxfnKwNnyLA?g_st=ic" target="_blank" rel="noopener">VER LOCALIZAÇÃO</a>
+        </article>
+
+        <article class="event">
+          <div class="icon nude-icon">◯</div>
+          <h3>CERIMÓNIA CIVIL</h3>
+          <time>13:00</time>
+          <p>Villa Verde<br>Moçal / Mozal</p>
+          <a class="outline-btn" href="https://maps.app.goo.gl/ryoopndxfnKwNnyLA?g_st=ic" target="_blank" rel="noopener">VER LOCALIZAÇÃO</a>
+        </article>
+
+        <article class="event">
+          <div class="icon">♢</div>
+          <h3>COPO DE ÁGUA</h3>
+          <time>14:30</time>
+          <p>Villa Verde<br>Moçal / Mozal</p>
+          <a class="outline-btn" href="https://maps.app.goo.gl/ryoopndxfnKwNnyLA?g_st=ic" target="_blank" rel="noopener">VER LOCALIZAÇÃO</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section soft" id="programa">
+      <p class="section-kicker">PROGRAMA</p>
+      <h2>Um dia para recordar</h2>
+      <div class="divider"></div>
+      <div class="timeline">
+        <div><span>10:00</span><b>♧</b><p>Cerimónia<br>Religiosa</p></div>
+        <div><span>13:00</span><b>♡</b><p>Cerimónia<br>Civil</p></div>
+        <div><span>14:30</span><b>♢</b><p>Copo de<br>Água</p></div>
+      </div>
+      <p class="note">Os restantes momentos do programa serão atualizados brevemente.</p>
+    </section>
+
+    <section class="photo-break">
+      <img src="assets/foto2.jpeg" alt="Fred e Maura">
+      <div class="photo-caption">Um novo capítulo começa aqui.</div>
+    </section>
+
+    <section class="section rsvp" id="rsvp">
+      <p class="section-kicker">ESTAREMOS À SUA ESPERA</p>
+      <h2>Confirmação de presença</h2>
+      <div class="divider"></div>
+      <p>A sua presença tornará este dia ainda mais especial para nós.</p>
+      <a class="btn black" id="rsvpBtn" href="#" target="_blank" rel="noopener">CONFIRMAR PRESENÇA</a>
+      <p class="small">Confirmação pelo WhatsApp.</p>
+    </section>
+
+    <section class="section" id="galeria">
+      <p class="section-kicker">ALGUNS MOMENTOS</p>
+      <h2>Galeria</h2>
+      <div class="divider"></div>
+      <div class="gallery">
+        <img src="assets/foto1.jpeg" alt="Fred e Maura no jardim">
+        <img src="assets/foto2.jpeg" alt="Fred e Maura em traje formal">
+        <img src="assets/foto3.jpeg" alt="Fred e Maura">
+      </div>
+    </section>
+
+    <section class="quote">
+      <p>“O que Deus uniu, o homem não separe.”</p>
+      <span>Mateus 19:6</span>
+    </section>
+  </main>
+
+  <footer>
+    <p class="footer-names">FRED &amp; MAURA</p>
+    <p>28 · AGOSTO · 2027</p>
+    <button class="calendar-btn" onclick="addCalendar()">＋ ADICIONAR AO CALENDÁRIO</button>
+    <p class="copyright">Feito com amor para os nossos convidados.</p>
+  </footer>
+
+  <!--
+    MÚSICA:
+    Por direitos autorais, este pacote não inclui a gravação de
+    "Die With A Smile". Para usar a música, coloque um ficheiro
+    de áudio que você tenha direito de usar em assets/music.mp3.
+  -->
+  <audio id="music" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
